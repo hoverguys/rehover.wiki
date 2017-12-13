@@ -1,4 +1,4 @@
-## File format documentation
+## File format specifications
 
 - [Models (BMB)](https://github.com/hoverguys/rehover/wiki/BMB-(Binary-Model-Blob)-format)
 - [Textures (BTB)](https://github.com/hoverguys/rehover/wiki/BTB-(Binary-Texture-Blob)-format)
