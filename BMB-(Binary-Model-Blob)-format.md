@@ -25,7 +25,8 @@ Due to how the physics in rehover is handled, the faces must be specified with a
 | Vertex positions | vertex position array | 12 * # of vertex positions |
 | Vertex normals | vertex normal array | 12 * # of vertex normals |
 | Texture coordinates | texture coordinate array | 8 * # of texture coords |
-| Faces | face data array | 18 * # of faces
+| Floor Faces | face data array | 18 * # of floor faces
+| Wall Faces | face data array | 18 * # of wall faces
 
 ## Header format
 
