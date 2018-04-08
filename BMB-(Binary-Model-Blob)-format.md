@@ -4,6 +4,10 @@ Since the target platform runs on PowerPC, assume all values are big-endian.
 
 Just like OBJ (original format), position, normals and coordinates are uncoupled and can be reused more than once.
 
+### Notes
+
+Due to how the physics in rehover is handled, the faces must be specified with a specific order: All faces with a normal between -0.01 and 0.01 must be placed after all the other ones
+
 ### Limits
 
 | Field | Limit |
